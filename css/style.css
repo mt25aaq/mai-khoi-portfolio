@@ -359,3 +359,91 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* Project Details Page */
+
+.project-details-section {
+    padding: 60px 20px;
+    min-height: 70vh;
+}
+
+.project-details-section .container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.project-details-section h1 {
+    font-size: 2.5rem;
+    margin: 25px 0 35px;
+}
+
+.back-link {
+    color: #1d4ed8;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.back-link:hover {
+    color: #1e3a8a;
+}
+
+.detail-card {
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    padding: 35px;
+    margin-bottom: 30px;
+    scroll-margin-top: 100px;
+}
+
+.project-category {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.detail-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.detail-card h3 {
+    font-size: 1.2rem;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.detail-card p {
+    color: #475569;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.detail-card ul {
+    padding-left: 25px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+.detail-card:target {
+    border: 2px solid #2563eb;
+}
+
+@media (max-width: 600px) {
+    .detail-card {
+        padding: 20px;
+    }
+
+    .project-details-section h1 {
+        font-size: 2rem;
+    }
+
+    .detail-card h2 {
+        font-size: 1.5rem;
+    }
+}
